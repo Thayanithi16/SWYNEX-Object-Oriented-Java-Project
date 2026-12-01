@@ -1,0 +1,5 @@
+B101|Effective Java|Joshua Bloch|Programming|3|3
+B102|Clean Code|Robert C. Martin|Software Engineering|2|2
+B103|Head First Java|Kathy Sierra|Java Basics|2|2
+B104|Design Patterns|Erich Gamma|Architecture|1|1
+B105|Data Structures and Algorithms in Java|Robert Lafore|Computer Science|2|2

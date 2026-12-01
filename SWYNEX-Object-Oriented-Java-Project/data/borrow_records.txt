@@ -1,0 +1,1 @@
+# Format: recordId|bookId|bookTitle|memberId|memberName|borrowDate|dueDate|returnDate|status
